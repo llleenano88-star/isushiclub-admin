@@ -11,6 +11,7 @@ const ITEMS = [
   { href: "/dish-order", icon: "↕", label: "Порядок блюд", ready: true },
   { href: "/offers", icon: "🎁", label: "Акции", ready: true },
   { href: "/extras", icon: "➕", label: "Доп. товары", ready: true },
+  { href: "/suggest", icon: "🛍", label: "Ещё что-нибудь", ready: true },
   { href: "/delivery", icon: "🚚", label: "Доставка", ready: true },
   { href: "/zones", icon: "🗺", label: "Зоны доставки", ready: true },
   { href: "/design", icon: "🎨", label: "Оформление сайта", ready: true },
